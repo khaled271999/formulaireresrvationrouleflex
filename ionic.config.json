@@ -1,0 +1,7 @@
+{
+  "name": "car-rental-form",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
